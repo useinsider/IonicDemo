@@ -1,18 +1,18 @@
 PODS:
-  - Capacitor (6.2.0):
+  - Capacitor (6.2.4):
     - CapacitorCordova
   - CapacitorApp (6.0.2):
     - Capacitor
-  - CapacitorCordova (6.2.0)
+  - CapacitorCordova (6.2.4)
   - CapacitorHaptics (6.0.2):
     - Capacitor
   - CapacitorKeyboard (6.0.3):
     - Capacitor
-  - CapacitorPushNotifications (6.0.4):
+  - CapacitorPushNotifications (6.0.5):
     - Capacitor
   - CapacitorStatusBar (6.0.2):
     - Capacitor
-  - CordovaPluginsStatic (6.2.0):
+  - CordovaPluginsStatic (6.2.4):
     - CapacitorCordova
     - InsiderGeofence (= 1.2.0)
     - InsiderHybrid (= 1.7.3)
@@ -60,14 +60,14 @@ EXTERNAL SOURCES:
     :path: "../capacitor-cordova-ios-plugins"
 
 SPEC CHECKSUMS:
-  Capacitor: 05d35014f4425b0740fc8776481f6a369ad071bf
+  Capacitor: af4262de4106215f1d4c27c544be1ebf2a5c7a33
   CapacitorApp: e1e6b7d05e444d593ca16fd6d76f2b7c48b5aea7
-  CapacitorCordova: b33e7f4aa4ed105dd43283acdd940964374a87d9
+  CapacitorCordova: 48049ee2e9e4c5ddc0f68d59ea1b47f9aeff9c0e
   CapacitorHaptics: 4fc15afe22b123d093e6ace24d95e8e3b1f261b9
   CapacitorKeyboard: e89189ad398b815b6ff7e52271f0fb4f911a0a0a
-  CapacitorPushNotifications: b3f20973cb167cb8fee622e309ec521134798241
+  CapacitorPushNotifications: 35abece14371c57172e8321c9ccc8b6fa35fabfe
   CapacitorStatusBar: b16799a26320ffa52f6c8b01737d5a95bbb8f3eb
-  CordovaPluginsStatic: b726c68668f29a3d898a40a5be89e37ed8822a96
+  CordovaPluginsStatic: f1bc48039005737b79bfc3bce9b77755b05d7f94
   InsiderGeofence: 659a75238a1319126ce9f8af4e9f3f5a1489266c
   InsiderHybrid: 790a0596b4e22ccb7ce7bd7eb3a70b890b42cf4f
   InsiderMobile: 9cd675c9b7a255f1e933795afb02976744330053
@@ -75,4 +75,4 @@ SPEC CHECKSUMS:
 
 PODFILE CHECKSUM: 8c9bb15510c736a2f0d7bb18788e201350695cd4
 
-COCOAPODS: 1.16.2
+COCOAPODS: 1.17.0
