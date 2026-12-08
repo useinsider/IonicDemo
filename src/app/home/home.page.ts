@@ -72,6 +72,7 @@ export class HomePage {
         },
       );
 
+      window.Insider.registerWithQuietPermission(false);
       window.Insider.setActiveForegroundPushView();
       window.Insider.startTrackingGeofence();
       window.Insider.enableLocationCollection(true);
