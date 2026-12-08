@@ -14,6 +14,7 @@ android {
         // FIXME-INSIDER: Please change with your application ID
         applicationId "com.useinsider.IonicDemo"
         minSdkVersion rootProject.ext.minSdkVersion
+        targetSdk = rootProject.ext.targetSdkVersion
         versionCode 1
         versionName "1.0"
         testInstrumentationRunner "androidx.test.runner.AndroidJUnitRunner"

@@ -31,6 +31,14 @@
     </array>
     <key>CFBundleVersion</key>
     <string>$(CURRENT_PROJECT_VERSION)</string>
+    <key>Insider</key>
+    <dict>
+      <key>Disabled Swizzlers</key>
+      <array>
+        <string>openURLWithOptions</string>
+        <string>continueUserActivity</string>
+      </array>
+    </dict>
     <key>LSRequiresIPhoneOS</key>
     <true/>
     <key>NSLocationAlwaysAndWhenInUseUsageDescription</key>
