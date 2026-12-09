@@ -71,3 +71,5 @@ Thumbs.db
 
 package-lock.json
 .vscode
+# Claude Code
+.claude/
