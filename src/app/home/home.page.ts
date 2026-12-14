@@ -80,6 +80,11 @@ export class HomePage {
       window.Insider.enableIpCollection(true);
       window.Insider.enableCarrierCollection(true);
 
+      // registerWithQuietPermission is a no-op on Android; POST_NOTIFICATIONS needs a runtime request.
+      if (this.platform.is('android')) {
+        await PushNotifications.requestPermissions();
+      }
+
       console.log('[INSIDER][initialize]: Method is triggered');
     } catch (error) {
       console.error('Insider init error:', error);
