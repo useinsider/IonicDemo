@@ -1,4 +1,4 @@
-import { Component } from '@angular/core';
+import { Component, ChangeDetectionStrategy } from '@angular/core';
 import { Platform } from '@ionic/angular';
 import { PushNotifications } from '@capacitor/push-notifications';
 
@@ -10,6 +10,7 @@ declare var Insider: any;
   selector: 'app-home',
   templateUrl: 'home.page.html',
   styleUrls: ['home.page.scss'],
+  changeDetection: ChangeDetectionStrategy.Eager,
   standalone: false,
 })
 
@@ -78,6 +79,11 @@ export class HomePage {
       window.Insider.enableLocationCollection(true);
       window.Insider.enableIpCollection(true);
       window.Insider.enableCarrierCollection(true);
+
+      // registerWithQuietPermission is a no-op on Android; POST_NOTIFICATIONS needs a runtime request.
+      if (this.platform.is('android')) {
+        await PushNotifications.requestPermissions();
+      }
 
       console.log('[INSIDER][initialize]: Method is triggered');
     } catch (error) {
