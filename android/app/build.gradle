@@ -12,7 +12,7 @@ android {
     compileSdk = rootProject.ext.compileSdkVersion
     defaultConfig {
         // FIXME-INSIDER: Please change with your application ID
-        applicationId "com.useinsider.IonicDemo"
+        applicationId "com.useinsider.ecommerce"
         minSdkVersion rootProject.ext.minSdkVersion
         targetSdk = rootProject.ext.targetSdkVersion
         versionCode 1

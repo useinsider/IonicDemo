@@ -56,7 +56,7 @@ export class HomePage {
       // FIXME-INSIDER: Kendi partner name ve app group'unuzu girin.
       await window.Insider.init(
         'your_partner_name',
-        'group.com.useinsider.IonicDemo',
+        'group.com.useinsider.mobile-ios',
         (callback: any) => {
           const result = callback?.result || {};
           switch (result.type) {
