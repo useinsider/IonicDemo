@@ -16,7 +16,7 @@
 @end
 
 // FIXME-INSIDER: Please change with your app group.
-static NSString *APP_GROUP = @"group.com.useinsider.IonicDemo";
+static NSString *APP_GROUP = @"group.com.useinsider.mobile-ios";
 
 @implementation NotificationViewController
 
